@@ -1,0 +1,108 @@
+{
+  "total_chunks": 20,
+  "successful": 0,
+  "failed": 20,
+  "cropped_soundtracks": [],
+  "failed_downloads": [
+    {
+      "chunk": 1,
+      "track": "'On Top Of The World' by Imagine Dragons (instrumental version)",
+      "topic": "Advice for Entrepreneurs"
+    },
+    {
+      "chunk": 2,
+      "track": "'Experience' by Ludovico Einaudi",
+      "topic": "Bill Gates' Engagement and Philanthropic Work in India"
+    },
+    {
+      "chunk": 3,
+      "track": "'A Sky Full of Stars' (Instrumental) by Coldplay",
+      "topic": "Global Health Initiatives in India"
+    },
+    {
+      "chunk": 4,
+      "track": "'The Theory of Everything' (main theme) by Jóhann Jóhannsson",
+      "topic": "The Role and Philosophy of Philanthropy"
+    },
+    {
+      "chunk": 5,
+      "track": "'Strategic Minds' (Instrumental)",
+      "topic": "Economic Systems and Philanthropy"
+    },
+    {
+      "chunk": 6,
+      "track": "'Good Life' (Instrumental) by OneRepublic",
+      "topic": "Fitness and Health Advice"
+    },
+    {
+      "chunk": 7,
+      "track": "'Dynamite' (Instrumental) by BTS",
+      "topic": "Sports"
+    },
+    {
+      "chunk": 8,
+      "track": "'New Horizons in Health' (Instrumental)",
+      "topic": "Health and Medical Advice"
+    },
+    {
+      "chunk": 9,
+      "track": "'Imagine' by John Lennon (Instrumental Version)",
+      "topic": "Climate Change & Entrepreneurship"
+    },
+    {
+      "chunk": 10,
+      "track": "'Time' by Hans Zimmer",
+      "topic": "Artificial Intelligence (AI)"
+    },
+    {
+      "chunk": 11,
+      "track": "'Adventure of a Lifetime' by Coldplay (Instrumental Version)",
+      "topic": "Investment in Climate Technologies"
+    },
+    {
+      "chunk": 12,
+      "track": "'On the Nature of Daylight' by Max Richter",
+      "topic": "Impact of Artificial General Intelligence on Society"
+    },
+    {
+      "chunk": 13,
+      "track": "'In Motion' by Trent Reznor & Atticus Ross (from The Social Network soundtrack)",
+      "topic": "Challenges for Indian Entrepreneurs in AI"
+    },
+    {
+      "chunk": 14,
+      "track": "'The Corporate Journey' by Soundridemusic",
+      "topic": "Business Idea: AI Entrepreneurship in India"
+    },
+    {
+      "chunk": 15,
+      "track": "'Best Day Of My Life' by American Authors",
+      "topic": "Business Idea: India's AI Opportunities in Healthcare and Agriculture"
+    },
+    {
+      "chunk": 16,
+      "track": "'Future Tech Visions (Instrumental)'",
+      "topic": "Advice for Entrepreneurs: Bill Gates' Strategy for Indian Startups"
+    },
+    {
+      "chunk": 17,
+      "track": "'Awake' by Tycho",
+      "topic": "Business Idea and Career Advice with AI"
+    },
+    {
+      "chunk": 18,
+      "track": "'2049' by Hans Zimmer & Benjamin Wallfisch",
+      "topic": "Future and Current Capabilities of AI and AGI"
+    },
+    {
+      "chunk": 19,
+      "track": "'Opening Credits' by Ben Salisbury & Geoff Barrow (from Ex Machina OST)",
+      "topic": "AI Technology"
+    },
+    {
+      "chunk": 20,
+      "track": "'Can't Stop The Feeling!' (Instrumental) by Justin Timberlake",
+      "topic": "Event Production"
+    }
+  ]
+}
